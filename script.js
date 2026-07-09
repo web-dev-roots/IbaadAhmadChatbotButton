@@ -1,0 +1,1 @@
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('mousemove',()=>c.style.transform='translateY(-8px)'));
